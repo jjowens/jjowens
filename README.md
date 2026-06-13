@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+This is my GitHub account. Unless stated others, I own those repos and it's not affliated, endorsed, nor owned by current and past employers.
+
 <!--
 **jjowens/jjowens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
